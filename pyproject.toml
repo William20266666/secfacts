@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secfacts"
+version = "0.1.0"
+description = "Free, dependency-free structured financial facts from SEC EDGAR XBRL companyfacts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["sec", "edgar", "xbrl", "financials", "fundamentals", "companyfacts", "investing"]
+authors = [{ name = "William20266666" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Intended Audience :: Financial and Insurance Industry",
+]
+dependencies = []  # standard library only
+
+[project.urls]
+Homepage = "https://github.com/William20266666/secfacts"
+Issues = "https://github.com/William20266666/secfacts/issues"
+
+[project.scripts]
+secfacts = "secfacts.cli:main"
+
+[tool.setuptools]
+packages = ["secfacts"]
